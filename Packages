@@ -14,3 +14,13 @@ Description: Vehicle Motion Cues (motion sickness dots) backported from iOS 18
 Author: MotionCues
 Name: MotionCues
 
+
+Package: duo
+Name: Duo
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Themes
+Author: bezau1
+Maintainer: bezau1
+Description: Duo icon set
+Filename: PUT_YOUR_LINK_HERE
