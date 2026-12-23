@@ -1,24 +1,23 @@
 Package: com.motioncues.tweak
-Version: 1.0.0-1+debug
+Version: 1.0.1-1+debug
 Architecture: iphoneos-arm64
 Maintainer: MotionCues
-Installed-Size: 276
+Installed-Size: 272
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/com.motioncues.tweak_1.0.0-1+debug_iphoneos-arm64.deb
-Size: 28840
-MD5sum: b7a383d4a7e0e241e8d95121647a00a8
-SHA1: 5d7060ed9e65c648e01eefb4b01b237842f80bb5
-SHA256: 021c40f3b98d90e5066581c3f842d16bcd5219193f968083af0740441398c664
+Filename: debs/com.motioncues.tweak_1.0.1-1+debug_iphoneos-arm64.deb
+Size: 28516
+MD5sum: e9202c4b1475d9be7cecaf2f84e413ee
+SHA1: 30913521a0b93554f584d4d5587c24d48936a755
+SHA256: 075f88af5cf266b4aa5ce0cc674361e67a5ff90cefebdafb1b0507354046327c
 Section: Tweaks
 Description: Vehicle Motion Cues (motion sickness dots) backported from iOS 18
 Author: MotionCues
 Name: MotionCues
 
-
 Package: duo
 Name: Duo
 Version: 1.0
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Section: Themes
 Author: bezau1
 Maintainer: bezau1
